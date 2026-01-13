@@ -32,7 +32,7 @@ app.use(
   })
 );
 
-app.use("/api/s1", router);
+app.use("/api/t1", router);
 
 app.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "../public/welcome.html"));

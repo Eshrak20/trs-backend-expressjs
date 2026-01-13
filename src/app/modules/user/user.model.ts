@@ -8,8 +8,8 @@ const UserSchema = new Schema<IUser>(
     // 🔹 Required fields
     name: { type: String, required: true },
     email: { type: String, required: true, unique: true },
-    secret: { type: String, required: true, unique: true },
     password: { type: String, required: true },
+    secret: { type: String, required: true, unique: true },
 
   },
   {
