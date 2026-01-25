@@ -1,6 +1,11 @@
 import { Router } from "express";
 import { UserRoutes } from "../modules/user/user.route";
 import { AuthRoutes } from "../modules/auth/auth.route";
+import { HomeMiniAboutRoutes } from "../modules/HomeMiniAbout/HomeMiniAbout.route";
+import { NewsRoutes } from "../modules/News/news.route";
+import { FormSubmissionRoutes } from "../modules/FormSubmission/formSubmission.route";
+import { SettingsRoutes } from "../modules/Settings/settings.route";
+import { OurLocationRoutes } from "../modules/OurLocation/ourLocation.route";
 
 export const router = Router();
 
@@ -12,6 +17,30 @@ const moduleRoutes = [
   {
     path: "/user",
     route: UserRoutes,
+  },
+  {
+    path: "/homeMiniAbout",
+    route: HomeMiniAboutRoutes,
+  },
+  {
+    path: "/news",
+    route: NewsRoutes,
+  },
+  {
+    path: "/formSubmission",
+    route: FormSubmissionRoutes,
+  },
+  {
+    path: "/setting",
+    route: SettingsRoutes,
+  },
+  {
+    path: "/setting",
+    route: SettingsRoutes,
+  },
+  {
+    path: "/ourLocation",
+    route: OurLocationRoutes,
   },
   
 ];

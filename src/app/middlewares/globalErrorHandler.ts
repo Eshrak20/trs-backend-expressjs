@@ -12,10 +12,17 @@ import { TErrorSources } from "../interfaces/error.types";
 import { deleteImageFromCLoudinary } from "../config/cloudinary.config";
 
 export const globalErrorHandler = async (err: any, req: Request, res: Response, next: NextFunction) => {
-    if (envVars.NODE_ENV === "development") {
-        console.log(err);
-    }
+    // if (envVars.NODE_ENV === "development") {
+    //     console.log(err);
+    // }
 
+    if (envVars.NODE_ENV === "development") {
+        if (err?.name === "ZodError") {
+            console.log("ZodError:", err.errors);
+        } else {
+            console.log(err.message);
+        }
+    }
 
 
     console.log({ file: req.files });

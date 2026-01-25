@@ -8,7 +8,7 @@ import "./app/config/passport";
 import { globalErrorHandler } from "./app/middlewares/globalErrorHandler";
 import notFound from "./app/middlewares/notFound";
 import { router } from "./app/routes";
-import path from "path";
+// import path from "path";
 
 const app = express();
 
@@ -35,8 +35,13 @@ app.use(
 app.use("/api/t1", router);
 
 app.get("/", (req, res) => {
-  res.sendFile(path.join(__dirname, "../public/welcome.html"));
+  res.send("🚀 Server is running!");
 });
+
+
+// app.get("/", (req, res) => {
+//   res.sendFile(path.join(__dirname, "../public/welcome.html"));
+// });
 
 app.use(globalErrorHandler);
 
